@@ -1,0 +1,4 @@
+# Requirements
+matplotlib
+numpy
+ipykernel
